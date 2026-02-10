@@ -1,0 +1,2472 @@
+[20-Dec-2025 09:45:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[20-Dec-2025 09:45:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[20-Dec-2025 09:45:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[20-Dec-2025 09:45:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[20-Dec-2025 09:45:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[20-Dec-2025 09:45:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[20-Dec-2025 09:45:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[20-Dec-2025 09:45:18 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[20-Dec-2025 09:45:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[20-Dec-2025 09:45:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[20-Dec-2025 09:45:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[20-Dec-2025 09:45:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[20-Dec-2025 09:45:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[20-Dec-2025 09:45:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[20-Dec-2025 09:45:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[20-Dec-2025 09:45:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[23-Dec-2025 09:40:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[23-Dec-2025 09:40:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[23-Dec-2025 09:40:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[23-Dec-2025 09:40:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[23-Dec-2025 09:40:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[23-Dec-2025 09:40:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[23-Dec-2025 09:40:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[23-Dec-2025 09:40:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[23-Dec-2025 09:40:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[23-Dec-2025 09:40:54 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[23-Dec-2025 09:40:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[23-Dec-2025 09:40:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[23-Dec-2025 09:40:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[23-Dec-2025 09:40:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[23-Dec-2025 09:40:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[23-Dec-2025 09:40:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[07-Jan-2026 14:57:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[07-Jan-2026 14:57:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[07-Jan-2026 14:57:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[07-Jan-2026 14:57:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[07-Jan-2026 14:57:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[07-Jan-2026 14:57:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[07-Jan-2026 14:57:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[07-Jan-2026 14:57:18 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[07-Jan-2026 14:57:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[07-Jan-2026 14:57:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[07-Jan-2026 14:57:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[07-Jan-2026 14:57:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[07-Jan-2026 14:57:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[07-Jan-2026 14:57:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[07-Jan-2026 14:57:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[07-Jan-2026 14:57:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[07-Jan-2026 14:57:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[07-Jan-2026 14:57:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[07-Jan-2026 15:19:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[07-Jan-2026 15:19:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[07-Jan-2026 15:19:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[07-Jan-2026 15:19:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[07-Jan-2026 15:19:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[07-Jan-2026 15:19:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[07-Jan-2026 15:19:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[07-Jan-2026 15:19:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[07-Jan-2026 15:19:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[07-Jan-2026 15:19:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[07-Jan-2026 15:19:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[07-Jan-2026 15:19:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[07-Jan-2026 15:19:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 11:41:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 11:41:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 11:41:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 11:41:41 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 11:41:42 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 11:41:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 11:41:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 11:41:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 11:41:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 11:41:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 11:41:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 11:41:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 11:41:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 11:41:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 11:41:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 11:41:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 11:41:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 11:41:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 11:49:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 11:49:59 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 11:50:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 11:50:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 11:50:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 11:50:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 11:50:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 11:50:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 11:50:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 11:50:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 11:50:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 11:50:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 11:50:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 11:50:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 11:50:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 11:50:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 11:50:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 11:50:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 11:55:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 11:55:42 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 11:55:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 11:55:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 11:55:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 11:55:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 11:55:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 11:55:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 11:55:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 11:55:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 11:55:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 11:55:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 11:55:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 11:55:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 11:57:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 11:57:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 11:57:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 11:57:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 11:57:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 12:03:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 12:03:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 12:03:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 12:03:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 12:03:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 12:03:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 12:03:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 12:03:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 12:03:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 12:03:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 12:03:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 12:03:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 12:03:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 12:03:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 12:03:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 12:03:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 12:03:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 12:03:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 12:12:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 12:12:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 12:12:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 12:12:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 12:12:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 12:12:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 12:12:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 12:12:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 12:12:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 12:12:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 12:12:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 12:12:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 12:12:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 12:12:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 12:12:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 12:12:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 12:12:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 12:12:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 12:22:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 12:23:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 12:23:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 12:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 12:23:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 12:23:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 12:23:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 12:23:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 12:23:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 12:23:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 12:23:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 12:23:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 12:23:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 12:23:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 12:23:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 12:23:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 12:23:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 12:23:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 12:29:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 12:29:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 12:29:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 12:29:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 12:29:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 12:29:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 12:29:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 12:29:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 12:29:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 12:29:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 12:29:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 12:29:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 12:29:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 12:29:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 12:29:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 12:29:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 12:29:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 12:29:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 12:36:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 12:36:42 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 12:36:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 12:36:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 12:36:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 12:36:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 12:36:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 12:36:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 12:36:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 12:36:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 12:36:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 12:36:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 12:36:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 12:36:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 12:36:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 12:36:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 12:36:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 12:36:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 12:47:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 12:47:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 12:47:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 12:47:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 12:47:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 12:47:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 12:47:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 12:47:40 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 12:47:40 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 12:47:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 12:47:42 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 12:47:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 12:47:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 12:47:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 12:47:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 12:47:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 12:47:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 12:47:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 12:54:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 12:54:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 12:54:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 12:54:54 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 12:54:54 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 12:54:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 12:54:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 12:54:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 12:54:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 12:54:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 12:54:59 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 12:55:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 12:55:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 12:55:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 12:55:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 12:55:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 12:55:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 12:55:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 13:02:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 13:02:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 13:02:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 13:02:59 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 13:03:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 13:03:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 13:03:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 13:03:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 13:03:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 13:03:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 13:03:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 13:03:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 13:03:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 13:03:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 13:03:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 13:03:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 13:03:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 13:03:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 13:16:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 13:16:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 13:16:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 13:17:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 13:17:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 13:17:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 13:17:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 13:17:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 13:17:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 13:17:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 13:17:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 13:17:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 13:17:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 13:17:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 13:17:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 13:17:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 13:17:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 13:17:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 13:29:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 13:29:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 13:29:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 13:29:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 13:29:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 13:29:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 13:29:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 13:29:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 13:29:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 13:29:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 13:30:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 13:30:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 13:30:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 13:30:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 13:30:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 13:30:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 13:30:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 13:30:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 13:45:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 13:45:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 13:45:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 13:45:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 13:45:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 13:45:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 13:45:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 13:45:54 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 13:45:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 13:45:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 13:45:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 13:45:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 13:45:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 13:45:59 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 13:46:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 13:46:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 13:46:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 13:46:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 13:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 13:57:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 13:57:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 13:58:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 13:58:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 13:58:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 13:58:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 13:58:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 13:58:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 13:58:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 13:58:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 13:58:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 13:58:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 13:58:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 13:58:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 13:58:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 13:58:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 13:58:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 14:14:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 14:14:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 20:33:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 20:33:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 20:33:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 20:33:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 20:33:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 20:33:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 20:33:18 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 20:33:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 20:33:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 20:33:23 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 20:33:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 20:33:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 20:33:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 20:33:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 20:33:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 20:33:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 20:38:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 20:38:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 20:38:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 20:38:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 20:38:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 20:38:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 20:38:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 20:38:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 20:38:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 20:38:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 20:38:54 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 20:38:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 20:38:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 20:38:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 20:38:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 20:38:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 20:38:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 20:39:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 20:41:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 20:41:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 20:41:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 20:41:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 20:41:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 20:41:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 20:51:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 20:51:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 20:51:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 20:51:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 20:51:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 20:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 20:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 20:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 20:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 20:51:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 20:51:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 20:51:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 20:51:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 20:51:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 20:51:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 20:51:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 20:51:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 20:51:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 20:54:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 20:54:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 20:54:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 20:54:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 20:54:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 20:54:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 20:54:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 20:54:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 20:54:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 20:54:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 20:54:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 20:54:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 21:00:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 21:00:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 21:00:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 21:00:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 21:00:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 21:00:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 21:00:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 21:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 21:00:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 21:00:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 21:01:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 21:01:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 21:01:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 21:01:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 21:01:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 21:01:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 21:01:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 21:01:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 21:23:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 21:23:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 21:23:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 21:24:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 21:24:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 21:24:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 21:24:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 21:24:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 21:24:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 21:24:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 21:24:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 21:24:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 21:24:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 21:24:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 21:24:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 21:24:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 21:24:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 21:24:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 21:29:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 21:29:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 21:29:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 21:29:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 21:29:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 21:29:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 21:29:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 21:29:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 21:29:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 21:29:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 21:29:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 21:29:40 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 21:29:41 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 21:29:41 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 21:29:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 21:29:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 21:29:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 21:29:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 21:41:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 21:41:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 21:41:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 21:41:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 21:41:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 21:41:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 21:41:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 21:41:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 21:41:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 21:41:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 21:41:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 21:41:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 21:41:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 21:41:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 21:41:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 21:41:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 21:41:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 21:41:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 22:07:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 22:07:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 22:07:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 22:07:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 22:07:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 22:07:18 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 22:07:18 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 22:07:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 22:07:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 22:07:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 22:07:23 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 22:07:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 22:07:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 22:07:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 22:07:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 22:07:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 22:07:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 22:07:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 22:12:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 22:12:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 22:12:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 22:12:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 22:12:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 22:12:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 22:12:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 22:12:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 22:12:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 22:12:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 22:12:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 22:12:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 22:12:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 22:12:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 22:12:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 22:12:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 22:12:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 22:12:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 22:18:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 22:18:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 22:18:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 22:18:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 22:18:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 22:18:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 22:18:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 22:18:40 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 22:18:41 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 22:18:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 22:18:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 22:18:48 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 22:18:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 22:18:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 22:18:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 22:18:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 22:18:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 22:18:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 22:22:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 22:22:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 22:22:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 22:22:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 22:22:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 22:22:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 22:22:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 22:22:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 22:22:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 22:22:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 22:22:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 22:22:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 22:22:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 22:22:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 22:22:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 22:22:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 22:22:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 22:22:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 22:26:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 22:26:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 22:26:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 22:26:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 22:26:54 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 22:26:54 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 22:26:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 22:26:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 22:26:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 22:26:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 22:27:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 22:27:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 22:27:11 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 22:27:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 22:27:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 22:27:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 22:27:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 22:27:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[13-Jan-2026 22:40:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[13-Jan-2026 22:41:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[13-Jan-2026 22:41:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 22:42:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[13-Jan-2026 22:42:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[13-Jan-2026 22:42:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[13-Jan-2026 22:42:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[13-Jan-2026 22:42:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[13-Jan-2026 22:42:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[13-Jan-2026 22:42:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[13-Jan-2026 22:42:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[13-Jan-2026 22:42:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[13-Jan-2026 22:42:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[13-Jan-2026 22:42:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[13-Jan-2026 22:42:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[13-Jan-2026 22:42:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[13-Jan-2026 22:42:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[13-Jan-2026 22:42:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[13-Jan-2026 22:42:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[10-Feb-2026 03:39:40 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/align.php on line 59
+[10-Feb-2026 03:39:41 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[10-Feb-2026 03:39:42 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[10-Feb-2026 03:39:42 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[10-Feb-2026 03:39:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[10-Feb-2026 03:39:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[10-Feb-2026 03:39:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/colors.php on line 138
+[10-Feb-2026 03:39:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/custom-classname.php on line 59
+[10-Feb-2026 03:39:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[10-Feb-2026 03:39:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[10-Feb-2026 03:39:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[10-Feb-2026 03:39:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/generated-classname.php on line 66
+[10-Feb-2026 03:39:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[10-Feb-2026 03:39:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[10-Feb-2026 03:39:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[10-Feb-2026 03:39:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[10-Feb-2026 03:39:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83
+[10-Feb-2026 03:39:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/typography.php on line 703
+[10-Feb-2026 04:03:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/aria-label.php on line 64
+[10-Feb-2026 04:03:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/background.php on line 108
+[10-Feb-2026 04:03:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-style-variations.php on line 251
+[10-Feb-2026 04:03:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/block-visibility.php on line 33
+[10-Feb-2026 04:03:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/border.php on line 170
+[10-Feb-2026 04:03:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/dimensions.php on line 164
+[10-Feb-2026 04:03:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/duotone.php on line 36
+[10-Feb-2026 04:03:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/elements.php on line 263
+[10-Feb-2026 04:03:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/layout.php on line 981
+[10-Feb-2026 04:03:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/position.php on line 145
+[10-Feb-2026 04:03:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/devac/public_html/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/settings.php on line 151
+[10-Feb-2026 04:03:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/shadow.php on line 79
+[10-Feb-2026 04:03:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Block_Supports" not found in /home/devac/public_html/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/block-supports/spacing.php on line 83

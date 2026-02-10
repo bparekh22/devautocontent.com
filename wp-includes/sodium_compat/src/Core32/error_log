@@ -1,0 +1,265 @@
+[07-Jan-2026 15:08:29 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php on line 12
+[07-Jan-2026 15:08:29 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php on line 10
+[07-Jan-2026 15:08:35 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[07-Jan-2026 15:08:45 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[07-Jan-2026 15:08:46 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php on line 10
+[07-Jan-2026 15:08:46 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Salsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php on line 10
+[07-Jan-2026 15:08:47 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php on line 10
+[07-Jan-2026 15:08:52 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php on line 10
+[07-Jan-2026 15:09:00 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php on line 12
+[07-Jan-2026 15:09:00 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php on line 10
+[07-Jan-2026 15:09:00 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php on line 10
+[07-Jan-2026 15:09:01 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php on line 10
+[07-Jan-2026 15:09:01 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HSalsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php on line 10
+[07-Jan-2026 15:26:19 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php on line 12
+[07-Jan-2026 15:26:20 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php on line 10
+[07-Jan-2026 15:26:25 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[07-Jan-2026 15:26:36 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[07-Jan-2026 15:26:36 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php on line 10
+[07-Jan-2026 15:26:36 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Salsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php on line 10
+[07-Jan-2026 15:26:37 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php on line 10
+[07-Jan-2026 15:26:43 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php on line 10
+[07-Jan-2026 15:26:48 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php on line 12
+[07-Jan-2026 15:26:48 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php on line 10
+[07-Jan-2026 15:26:49 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php on line 10
+[07-Jan-2026 15:26:49 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php on line 10
+[07-Jan-2026 15:26:49 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HSalsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php on line 10
+[13-Jan-2026 13:10:50 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php on line 12
+[13-Jan-2026 13:10:51 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php on line 10
+[13-Jan-2026 13:10:51 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php on line 10
+[13-Jan-2026 13:10:53 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[13-Jan-2026 13:10:54 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php on line 10
+[13-Jan-2026 13:10:55 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php on line 10
+[13-Jan-2026 13:10:56 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HSalsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php on line 10
+[13-Jan-2026 13:10:57 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php on line 10
+[13-Jan-2026 13:10:57 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[13-Jan-2026 13:10:58 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Salsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php on line 10
+[13-Jan-2026 13:10:59 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php on line 10
+[13-Jan-2026 13:11:04 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php on line 10
+[13-Jan-2026 13:11:05 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php on line 12
+[10-Feb-2026 03:52:29 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php on line 12
+[10-Feb-2026 03:52:29 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php on line 10
+[10-Feb-2026 03:52:36 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[10-Feb-2026 03:52:48 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[10-Feb-2026 03:52:48 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php on line 10
+[10-Feb-2026 03:52:49 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Salsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php on line 10
+[10-Feb-2026 03:52:50 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php on line 10
+[10-Feb-2026 03:52:56 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php on line 10
+[10-Feb-2026 03:53:02 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php on line 12
+[10-Feb-2026 03:53:03 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php on line 10
+[10-Feb-2026 03:53:03 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php on line 10
+[10-Feb-2026 03:53:04 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php on line 10
+[10-Feb-2026 03:53:04 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HSalsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php on line 10
+[10-Feb-2026 04:11:25 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/BLAKE2b.php on line 12
+[10-Feb-2026 04:11:25 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20.php on line 10
+[10-Feb-2026 04:11:32 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[10-Feb-2026 04:11:45 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519_H" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php:16
+Stack trace:
+#0 /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Curve25519.php on line 16
+[10-Feb-2026 04:11:45 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HChaCha20.php on line 10
+[10-Feb-2026 04:11:46 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Salsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/HSalsa20.php on line 10
+[10-Feb-2026 04:11:48 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Poly1305.php on line 10
+[10-Feb-2026 04:11:54 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Salsa20.php on line 10
+[10-Feb-2026 04:12:01 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/SipHash.php on line 12
+[10-Feb-2026 04:12:01 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/Util.php on line 10
+[10-Feb-2026 04:12:02 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Curve25519" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/X25519.php on line 10
+[10-Feb-2026 04:12:03 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HChaCha20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XChaCha20.php on line 10
+[10-Feb-2026 04:12:04 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_HSalsa20" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core32/XSalsa20.php on line 10

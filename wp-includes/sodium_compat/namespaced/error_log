@@ -1,0 +1,60 @@
+[07-Jan-2026 15:06:56 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php on line 4
+[07-Jan-2026 15:07:30 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Crypto" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php on line 4
+[07-Jan-2026 15:07:30 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_File" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php on line 4
+[07-Jan-2026 15:24:46 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php on line 4
+[07-Jan-2026 15:25:17 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Crypto" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php on line 4
+[07-Jan-2026 15:25:18 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_File" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php on line 4
+[13-Jan-2026 13:24:31 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_File" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php on line 4
+[13-Jan-2026 13:24:32 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Crypto" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php on line 4
+[13-Jan-2026 13:24:34 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php on line 4
+[10-Feb-2026 03:50:32 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php on line 4
+[10-Feb-2026 03:51:16 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Crypto" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php on line 4
+[10-Feb-2026 03:51:16 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_File" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php on line 4
+[10-Feb-2026 04:09:32 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Compat.php on line 4
+[10-Feb-2026 04:10:11 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Crypto" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/Crypto.php on line 4
+[10-Feb-2026 04:10:11 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_File" not found in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/namespaced/File.php on line 4

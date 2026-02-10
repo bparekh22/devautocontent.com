@@ -1,0 +1,16 @@
+[07-Jan-2026 15:07:49 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES_KeySchedule" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[07-Jan-2026 15:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES_KeySchedule" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[10-Feb-2026 03:51:38 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES_KeySchedule" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[10-Feb-2026 04:10:34 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES_KeySchedule" not found in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10

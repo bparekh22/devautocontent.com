@@ -1,0 +1,28 @@
+[20-Dec-2025 09:40:56 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[23-Dec-2025 09:35:21 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[07-Jan-2026 14:54:06 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[07-Jan-2026 15:12:01 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[13-Jan-2026 22:44:05 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[10-Feb-2026 03:36:09 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[10-Feb-2026 03:56:22 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24

@@ -1,0 +1,28 @@
+[20-Dec-2025 09:41:35 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26
+[23-Dec-2025 09:36:06 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26
+[07-Jan-2026 14:54:32 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26
+[07-Jan-2026 15:12:22 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26
+[13-Jan-2026 20:36:45 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26
+[10-Feb-2026 03:36:38 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26
+[10-Feb-2026 03:56:48 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26

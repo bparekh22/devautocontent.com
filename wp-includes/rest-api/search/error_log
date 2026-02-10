@@ -1,0 +1,84 @@
+[20-Dec-2025 09:56:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php on line 17
+[20-Dec-2025 09:56:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php on line 17
+[20-Dec-2025 09:56:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php on line 17
+[23-Dec-2025 09:54:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php on line 17
+[23-Dec-2025 09:54:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php on line 17
+[23-Dec-2025 09:54:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php on line 17
+[07-Jan-2026 15:06:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php on line 17
+[07-Jan-2026 15:06:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php on line 17
+[07-Jan-2026 15:06:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php on line 17
+[07-Jan-2026 15:24:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php on line 17
+[07-Jan-2026 15:24:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php on line 17
+[07-Jan-2026 15:24:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php on line 17
+[13-Jan-2026 20:35:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php on line 17
+[13-Jan-2026 20:35:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php on line 17
+[13-Jan-2026 20:35:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php on line 17
+[10-Feb-2026 03:49:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php on line 17
+[10-Feb-2026 03:49:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php on line 17
+[10-Feb-2026 03:49:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php on line 17
+[10-Feb-2026 04:09:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php on line 17
+[10-Feb-2026 04:09:09 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-post-search-handler.php on line 17
+[10-Feb-2026 04:09:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Search_Handler" not found in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/search/class-wp-rest-term-search-handler.php on line 17

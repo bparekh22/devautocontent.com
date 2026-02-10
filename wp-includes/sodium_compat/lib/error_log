@@ -1,0 +1,24 @@
+[05-Jan-2026 23:13:34 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[07-Jan-2026 15:06:51 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[07-Jan-2026 15:24:42 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[13-Jan-2026 13:24:05 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-Feb-2026 03:50:25 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-Feb-2026 04:09:26 UTC] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Compat" not found in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6

@@ -1,0 +1,100 @@
+[07-Jan-2026 14:55:59 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Exception" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php on line 17
+[07-Jan-2026 14:55:59 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php on line 21
+[07-Jan-2026 14:56:00 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php on line 20
+[07-Jan-2026 14:56:00 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php on line 22
+[07-Jan-2026 14:56:01 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php on line 18
+[07-Jan-2026 15:13:49 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Exception" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php on line 17
+[07-Jan-2026 15:13:49 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php on line 21
+[07-Jan-2026 15:13:50 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php on line 20
+[07-Jan-2026 15:13:50 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php on line 22
+[07-Jan-2026 15:13:51 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php on line 18
+[13-Jan-2026 20:41:06 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Exception" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php on line 17
+[13-Jan-2026 20:41:09 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php on line 22
+[13-Jan-2026 20:41:11 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php on line 21
+[13-Jan-2026 20:41:13 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php on line 20
+[13-Jan-2026 20:41:15 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php on line 18
+[10-Feb-2026 03:38:12 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Exception" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php on line 17
+[10-Feb-2026 03:38:12 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php on line 21
+[10-Feb-2026 03:38:13 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php on line 20
+[10-Feb-2026 03:38:14 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php on line 22
+[10-Feb-2026 03:38:15 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php on line 18
+[10-Feb-2026 03:58:22 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Exception" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/ClientException.php on line 17
+[10-Feb-2026 03:58:23 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/FileClient.php on line 21
+[10-Feb-2026 03:58:24 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr7Response.php on line 20
+[10-Feb-2026 03:58:24 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Client" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/Psr18Client.php on line 22
+[10-Feb-2026 03:58:25 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/HTTP/RawTextResponse.php on line 18

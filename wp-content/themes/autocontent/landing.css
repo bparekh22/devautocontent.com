@@ -1,0 +1,90 @@
+:root{
+  --bg: #0f1115;        /* page background */
+  --card: #171a20;      /* panels/cards */
+  --text: #e9edf1;
+  --muted: #a9b0bb;
+  --brand: #2c7dff;     /* primary blue from landing CTA */
+  --brand-2: #3bd16f;   /* green accent if needed */
+  --danger: #ff5c5c;
+
+  --radius: 1.25rem;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+
+  --h1: clamp(2rem, 3vw, 3rem);
+  --h2: clamp(1.5rem, 2.2vw, 2.25rem);
+  --h3: clamp(1.25rem, 1.6vw, 1.5rem);
+  --body: 17px;
+  --tight: -0.01em;
+}
+
+/* base */
+body{
+  background: var(--bg);
+  color: var(--text);
+  letter-spacing: var(--tight);
+  font-size: var(--body);
+}
+a{ color: var(--brand); text-decoration: none }
+a:hover{ opacity:.9; }
+
+/* cards + panels like pricing and checkout */
+.card,
+.widget,
+.post-item,
+.edd-checkout, .sc-checkout, .woocommerce-checkout form{
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255,255,255,.06);
+}
+
+/* headings */
+h1{ font-size: var(--h1) }
+h2{ font-size: var(--h2) }
+h3{ font-size: var(--h3) }
+
+/* buttons to match landing CTAs */
+.button,
+a.button,
+input[type=submit],
+.edd-submit, .sc-button, .woocommerce a.button, .woocommerce button.button{
+  background: var(--brand);
+  color: #fff;
+  border-radius: 999px;
+  padding: .9rem 1.4rem;
+  border: 0;
+  line-height: 1;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(44,125,255,.35);
+}
+.button.is-ghost,
+.button.alt{
+  background: transparent;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,.18);
+}
+
+/* tables and forms dark mode */
+table, th, td{ border-color: rgba(255,255,255,.08) }
+input, select, textarea{
+  background: #0b0e13;
+  border: 1px solid rgba(255,255,255,.12);
+  color: var(--text);
+  border-radius: .75rem;
+}
+
+/* pricing feature ticks */
+li .fa-check, .icon-ok{
+  color: var(--brand-2);
+}
+
+/* header + footer to match landing */
+#Top_bar, .mfn-header, header.site-header{
+  background: transparent;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  backdrop-filter: saturate(140%) blur(10px);
+}
+#Footer, footer.site-footer{
+  background: #0b0e13;
+  border-top: 1px solid rgba(255,255,255,.06);
+}

@@ -1,0 +1,252 @@
+[20-Dec-2025 09:42:55 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[20-Dec-2025 09:42:55 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[20-Dec-2025 09:42:56 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[20-Dec-2025 09:42:56 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[20-Dec-2025 09:42:57 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[20-Dec-2025 09:42:57 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[20-Dec-2025 09:42:57 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[20-Dec-2025 09:42:58 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[20-Dec-2025 09:42:58 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[23-Dec-2025 09:37:39 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[23-Dec-2025 09:37:40 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[23-Dec-2025 09:37:41 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[23-Dec-2025 09:37:42 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[23-Dec-2025 09:37:43 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[23-Dec-2025 09:37:43 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[23-Dec-2025 09:37:44 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[23-Dec-2025 09:37:46 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[23-Dec-2025 09:37:47 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[07-Jan-2026 14:55:38 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[07-Jan-2026 14:55:38 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[07-Jan-2026 14:55:39 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[07-Jan-2026 14:55:40 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[07-Jan-2026 14:55:40 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[07-Jan-2026 14:55:41 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[07-Jan-2026 14:55:41 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[07-Jan-2026 14:55:42 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[07-Jan-2026 14:55:42 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[07-Jan-2026 15:13:26 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[07-Jan-2026 15:13:27 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[07-Jan-2026 15:13:27 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[07-Jan-2026 15:13:28 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[07-Jan-2026 15:13:28 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[07-Jan-2026 15:13:29 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[07-Jan-2026 15:13:29 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[07-Jan-2026 15:13:30 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[07-Jan-2026 15:13:30 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[13-Jan-2026 20:40:52 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[13-Jan-2026 20:40:53 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[13-Jan-2026 20:40:54 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[13-Jan-2026 20:40:55 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[13-Jan-2026 20:40:55 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[13-Jan-2026 20:40:56 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[13-Jan-2026 20:40:57 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[13-Jan-2026 20:40:57 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[13-Jan-2026 20:40:59 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[10-Feb-2026 03:37:48 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[10-Feb-2026 03:37:49 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[10-Feb-2026 03:37:50 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[10-Feb-2026 03:37:51 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[10-Feb-2026 03:37:51 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[10-Feb-2026 03:37:52 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[10-Feb-2026 03:37:52 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[10-Feb-2026 03:37:53 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[10-Feb-2026 03:37:54 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[10-Feb-2026 03:57:58 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[10-Feb-2026 03:57:59 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[10-Feb-2026 03:58:00 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[10-Feb-2026 03:58:01 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[10-Feb-2026 03:58:01 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[10-Feb-2026 03:58:02 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[10-Feb-2026 03:58:03 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[10-Feb-2026 03:58:04 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[10-Feb-2026 03:58:04 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25

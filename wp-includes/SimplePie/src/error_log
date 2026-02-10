@@ -1,0 +1,168 @@
+[20-Dec-2025 09:43:25 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/File.php on line 21
+[20-Dec-2025 09:43:32 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[20-Dec-2025 09:43:33 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[20-Dec-2025 09:43:47 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[20-Dec-2025 09:43:48 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[20-Dec-2025 09:43:49 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[23-Dec-2025 09:38:20 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/File.php on line 21
+[23-Dec-2025 09:38:28 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[23-Dec-2025 09:38:29 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[23-Dec-2025 09:38:47 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[23-Dec-2025 09:38:49 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[23-Dec-2025 09:38:50 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[07-Jan-2026 14:55:53 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/File.php on line 21
+[07-Jan-2026 14:56:02 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[07-Jan-2026 14:56:02 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[07-Jan-2026 14:56:12 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[07-Jan-2026 14:56:13 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[07-Jan-2026 14:56:13 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[07-Jan-2026 15:13:44 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/File.php on line 21
+[07-Jan-2026 15:13:51 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[07-Jan-2026 15:13:52 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[07-Jan-2026 15:14:02 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[07-Jan-2026 15:14:03 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[07-Jan-2026 15:14:04 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[13-Jan-2026 20:40:50 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[13-Jan-2026 20:41:03 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[13-Jan-2026 20:41:18 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[13-Jan-2026 20:41:19 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[13-Jan-2026 20:41:22 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/File.php on line 21
+[13-Jan-2026 20:41:27 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[10-Feb-2026 03:38:06 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/File.php on line 21
+[10-Feb-2026 03:38:16 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[10-Feb-2026 03:38:17 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[10-Feb-2026 03:38:27 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[10-Feb-2026 03:38:29 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[10-Feb-2026 03:38:30 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[10-Feb-2026 03:58:17 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/devac/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/File.php on line 21
+[10-Feb-2026 03:58:26 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[10-Feb-2026 03:58:27 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[10-Feb-2026 03:58:37 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[10-Feb-2026 03:58:39 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[10-Feb-2026 03:58:40 UTC] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/devac/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/src/Source.php on line 17

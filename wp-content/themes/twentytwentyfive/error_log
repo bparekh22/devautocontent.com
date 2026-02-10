@@ -1,0 +1,4 @@
+[10-Jan-2026 21:01:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/devac/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25

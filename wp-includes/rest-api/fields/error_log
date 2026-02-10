@@ -1,0 +1,112 @@
+[20-Dec-2025 09:56:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[20-Dec-2025 09:56:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[20-Dec-2025 09:56:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[20-Dec-2025 09:56:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[23-Dec-2025 09:54:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[23-Dec-2025 09:54:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[23-Dec-2025 09:54:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[23-Dec-2025 09:54:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[07-Jan-2026 15:06:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[07-Jan-2026 15:06:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[07-Jan-2026 15:06:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[07-Jan-2026 15:06:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[07-Jan-2026 15:24:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[07-Jan-2026 15:24:23 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[07-Jan-2026 15:24:23 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[07-Jan-2026 15:24:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[13-Jan-2026 20:36:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[13-Jan-2026 20:36:31 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[13-Jan-2026 20:36:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[13-Jan-2026 20:36:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[10-Feb-2026 03:49:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[10-Feb-2026 03:49:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[10-Feb-2026 03:49:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[10-Feb-2026 03:49:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[10-Feb-2026 04:09:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[10-Feb-2026 04:09:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[10-Feb-2026 04:09:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[10-Feb-2026 04:09:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17

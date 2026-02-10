@@ -1,0 +1,280 @@
+[20-Dec-2025 09:49:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[20-Dec-2025 09:49:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[23-Dec-2025 09:46:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[23-Dec-2025 09:46:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[07-Jan-2026 15:00:23 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[07-Jan-2026 15:00:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[07-Jan-2026 15:19:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[07-Jan-2026 15:19:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 11:42:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 11:42:30 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 11:50:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 11:50:59 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 11:57:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 11:57:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 12:04:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 12:04:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 12:13:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 12:13:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 12:23:44 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 12:23:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 12:30:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 12:30:53 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 12:37:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 12:38:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 12:48:07 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 12:48:10 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 12:56:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 12:56:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 13:05:56 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 13:05:59 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 13:19:14 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 13:19:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 13:30:40 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 13:30:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 13:47:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 13:47:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 14:00:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 14:00:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 20:34:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 20:34:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 20:39:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 20:39:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 20:52:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 20:52:37 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 21:02:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 21:02:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 21:11:33 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 21:25:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 21:26:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 21:30:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 21:30:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 21:44:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 21:44:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 22:07:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 22:07:58 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 22:12:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 22:13:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 22:19:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 22:19:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 22:23:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 22:23:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 22:32:29 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 22:32:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[13-Jan-2026 22:42:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[13-Jan-2026 22:42:59 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[10-Feb-2026 03:43:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[10-Feb-2026 03:43:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[10-Feb-2026 04:03:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[10-Feb-2026 04:03:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/html-api/html5-named-character-references.php on line 38

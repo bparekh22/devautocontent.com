@@ -1,0 +1,128 @@
+[20-Dec-2025 09:49:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[23-Dec-2025 09:46:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[07-Jan-2026 15:00:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 11:38:12 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 11:45:16 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 11:52:28 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 11:52:51 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 11:59:32 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 12:06:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 12:18:27 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 12:26:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 12:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 12:42:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 12:50:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 12:59:26 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 13:11:45 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 13:25:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 13:35:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 13:53:13 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 14:05:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 20:36:52 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 20:44:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 20:54:25 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 21:27:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 21:34:36 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 21:50:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 22:10:34 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 22:14:06 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 22:20:42 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 22:24:47 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[13-Jan-2026 22:35:23 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[10-Feb-2026 03:43:50 UTC] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18

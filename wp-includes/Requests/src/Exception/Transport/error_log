@@ -1,0 +1,16 @@
+[07-Jan-2026 14:54:00 UTC] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[07-Jan-2026 15:11:52 UTC] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[10-Feb-2026 03:36:02 UTC] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[10-Feb-2026 03:56:14 UTC] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17

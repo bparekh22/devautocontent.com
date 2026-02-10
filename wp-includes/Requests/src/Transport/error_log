@@ -1,0 +1,56 @@
+[20-Dec-2025 09:41:11 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[20-Dec-2025 09:41:12 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[23-Dec-2025 09:35:39 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[23-Dec-2025 09:35:39 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[07-Jan-2026 14:54:17 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[07-Jan-2026 14:54:18 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[07-Jan-2026 15:12:12 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[07-Jan-2026 15:12:12 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[13-Jan-2026 22:44:01 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[13-Jan-2026 22:44:01 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[10-Feb-2026 03:36:22 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[10-Feb-2026 03:36:22 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[10-Feb-2026 03:56:35 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[10-Feb-2026 03:56:36 UTC] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25

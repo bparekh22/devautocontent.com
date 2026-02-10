@@ -1,0 +1,28 @@
+[20-Dec-2025 09:40:22 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/devac/public_html/wp-includes/Requests/library/Requests.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/library/Requests.php on line 12
+[23-Dec-2025 09:34:38 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/devac/public_html/wp-includes/Requests/library/Requests.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/library/Requests.php on line 12
+[07-Jan-2026 14:53:13 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/devac/public_html/wp-includes/Requests/library/Requests.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/library/Requests.php on line 12
+[07-Jan-2026 15:11:06 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/devac/public_html/wp-includes/Requests/library/Requests.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/library/Requests.php on line 12
+[13-Jan-2026 22:35:17 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/devac/public_html/wp-includes/Requests/library/Requests.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/library/Requests.php on line 12
+[10-Feb-2026 03:35:08 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/devac/public_html/wp-includes/Requests/library/Requests.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/library/Requests.php on line 12
+[10-Feb-2026 03:55:20 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/devac/public_html/wp-includes/Requests/library/Requests.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/Requests/library/Requests.php on line 12

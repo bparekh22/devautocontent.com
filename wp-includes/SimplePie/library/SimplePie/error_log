@@ -1,0 +1,28 @@
+[20-Dec-2025 09:41:51 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
+[23-Dec-2025 09:36:25 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
+[07-Jan-2026 14:54:52 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
+[07-Jan-2026 15:12:43 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
+[13-Jan-2026 20:36:40 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
+[10-Feb-2026 03:37:01 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
+[10-Feb-2026 03:57:11 UTC] PHP Fatal error:  Uncaught Error: Class "SimplePie" not found in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/devac/public_html/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
